@@ -53,7 +53,7 @@
   /* 中性色系 — 深色 */
   --c-bg             : #121212;
   --c-bg-rgb         : 18 18 18;
-  --c-text           : #e0e0e0;
+  --c-text           : #FFFFFF;
   --c-text-rgb       : 224 224 224;
   --c-text-action    : #dadada;
   --c-text-mute      : #c2c2c2;
@@ -1652,10 +1652,9 @@ body[data-font="serif"] {
   font-family: 'Noto Serif TC', 'PMingLiU', serif;
   text-rendering: geometricPrecision;
   font-synthesis: none;
-  font-weight: 600;
+  font-weight: 500;
   -webkit-font-smoothing: antialiased;
 }
-/* 襯線模式只載入 600，介面上指定其他字重的文字也一律以 600 顯示 */
 body[data-font="rounded"] {
   font-family: 'Huninn', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif;
   text-rendering: auto;
