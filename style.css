@@ -1649,6 +1649,7 @@ body[data-font="serif"] {
   font-family: 'Noto Serif TC', 'PMingLiU', serif;
   text-rendering: geometricPrecision;
   font-synthesis: none;
+  font-weight: 700;
   -webkit-font-smoothing: antialiased;
 }
 body[data-font="rounded"] {
