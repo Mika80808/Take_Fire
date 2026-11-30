@@ -55,11 +55,11 @@
   --c-bg-rgb         : 18 18 18;
   --c-text           : #e0e0e0;
   --c-text-rgb       : 224 224 224;
-  --c-text-action    : #aaaaaa;
-  --c-text-mute      : #888888;
+  --c-text-action    : #cfcfcf;
+  --c-text-mute      : #ababab;
 
   /* 功能說明文字 */
-  --c-hint           : #666666;
+  --c-hint           : #8a8a8a;
 
   /* 功能色 */
   --c-danger         : #d9534f;
@@ -415,7 +415,7 @@ body {
 .msg-row.player .msg-col { align-items: flex-end; }
 
 .msg-name {
-  font-size: calc(11px * var(--font-scale, 1));
+  font-size: calc(12px * var(--font-scale, 1));
   color: var(--c-text-mute);
   padding: 0 4px;
   font-weight: 500;
@@ -431,7 +431,7 @@ body {
 .msg-row.player .msg-wrap { flex-direction: row-reverse; }
 
 .msg-time {
-  font-size: calc(10px * var(--font-scale, 1));
+  font-size: calc(11px * var(--font-scale, 1));
   color: rgb(var(--c-text-rgb, 0 0 0) / 0.35);
   flex-shrink: 0;
   align-self: flex-end;
@@ -445,7 +445,7 @@ body {
   border-radius: var(--radius-xl);
   padding: 14px 20px;
   line-height: 1.6;
-  font-size: calc(14.5px * var(--font-scale, 1));
+  font-size: calc(16px * var(--font-scale, 1));
   border: 1px solid rgb(var(--c-primary-rgb) / 0.25);
   box-shadow: var(--shadow-sm);
   transition: transform 0.2s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.2s;
@@ -542,7 +542,7 @@ body {
   width: min(560px, 92%);
   text-align: center;
   color: #fff;
-  font-size: calc(14.5px * var(--font-scale, 1));
+  font-size: calc(16px * var(--font-scale, 1));
   line-height: 1.6;
   white-space: pre-wrap;
   padding: 12px 20px;
@@ -1600,6 +1600,9 @@ body { --c-accent: var(--c-primary); --c-accent-rgb: var(--c-primary-rgb); }
 body:not([data-theme]),
 body[data-theme="jazz"]      { --c-accent: #558bff; --c-accent-rgb: 85 139 255; }
 body[data-theme="cyberpunk"] { --c-accent-rgb: 173 144 255; }   /* 它的 --c-primary-rgb 是近白色，與 #ad90ff 不符 */
+/* 深色主題的敘述文字不再額外調淡，維持可讀亮度 */
+body:not([data-theme]) .t-action,
+body[data-theme="jazz"] .t-action { opacity: 1; }
 
 body[data-theme="LoveSong"] {
   color-scheme: light;
@@ -1652,6 +1655,7 @@ body[data-font="serif"] {
   font-weight: 700;
   -webkit-font-smoothing: antialiased;
 }
+/* 襯線模式只載入 700，介面上原本指定較細字重的文字也一律以 700 顯示 */
 body[data-font="rounded"] {
   font-family: 'Huninn', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif;
   text-rendering: auto;
@@ -3645,6 +3649,6 @@ body.file-dragging #drop-overlay { display: flex; }
 .modal-box.wide .modal-textarea-field {
   height: min(60vh, 560px);
   min-height: 200px;
-  font-size: calc(14.5px * var(--font-scale, 1));
+  font-size: calc(16px * var(--font-scale, 1));
   text-align: left;
 }
